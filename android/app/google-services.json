@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "23978286112",
+    "project_id": "ambulanceapp-cfade",
+    "storage_bucket": "ambulanceapp-cfade.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23978286112:android:47e4c315a567b5ffd9b045",
+        "android_client_info": {
+          "package_name": "com.ambulance.app.ambulance_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgNBLUn05ySmOMqdMIDONTGBpT7TmUmz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23978286112:android:ce42c659c7552a81d9b045",
+        "android_client_info": {
+          "package_name": "com.example.doctor_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgNBLUn05ySmOMqdMIDONTGBpT7TmUmz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23978286112:android:6f4f7165b510f650d9b045",
+        "android_client_info": {
+          "package_name": "com.example.mk_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgNBLUn05ySmOMqdMIDONTGBpT7TmUmz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23978286112:android:96dccc545b907558d9b045",
+        "android_client_info": {
+          "package_name": "com.example.smart_ai_bloodlink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgNBLUn05ySmOMqdMIDONTGBpT7TmUmz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23978286112:android:dc32f4a361b45db9d9b045",
+        "android_client_info": {
+          "package_name": "com.example.smart_traffic_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgNBLUn05ySmOMqdMIDONTGBpT7TmUmz4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
